@@ -14,6 +14,7 @@ An interactive Power BI dashboard that analyses mobile phone sales by brand, mod
 - Sales by day of the week (area chart)
 - Sales by city (treemap)
 - Slicers for brand, model, payment method, year and month
+- ![Mobile Sales Dashboard](dashboard.png)
 
 **2. MTD Report**
 - Month-to-date sales trend across year, quarter, month and day
