@@ -1,0 +1,18 @@
+-- Measures used in the Mobile Sales dashboard
+
+Total_Quantity = SUM(Sales_Data[Units Sold])
+
+Total_Sales = SUMX(Sales_Data, Sales_Data[Units Sold] * Sales_Data[Price Per Unit])
+
+Transactions = COUNTROWS(Sales_Data)
+
+Average_Price = AVERAGE(Sales_Data[Price Per Unit])
+
+-- Month to date sales
+MTD = TOTALMTD([Total_Sales], Custom_Calendar[Date].[Date])
+
+-- Sales for the same period in the previous year
+Same Period Last Year = CALCULATE(
+    [Total_Sales],
+    SAMEPERIODLASTYEAR(Custom_Calendar[Date].[Date])
+)
